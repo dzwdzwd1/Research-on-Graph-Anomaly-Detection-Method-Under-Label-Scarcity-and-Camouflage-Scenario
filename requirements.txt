@@ -1,0 +1,14 @@
+# GraphConsis PyTorch (no TensorFlow)
+
+torch>=1.9.0
+numpy>=1.18.0,<2.0.0
+scipy>=1.5.0
+scikit-learn>=0.24.0
+networkx>=2.5
+joblib>=1.0.0
+
+
+# conda create -n consispt python=3.9 -y 
+# conda activate consispt 
+# pip install -r requirements.txt 
+# python supervised_train.py 
